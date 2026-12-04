@@ -3,19 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assistant Hub</title>
-<style>
-  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
-  h1 { color: #312E81; }
-  a { color: #0F766E; }
-</style>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<title>Assistant Hub — a personal team of AI assistants</title>
+<meta name="description" content="Assistant Hub is a private, single-user assistant that plans its owner's week on Google Calendar.">
 </head>
 <body>
-<h1>Assistant Hub</h1>
-<p>Assistant Hub is a personal assistant used only by its owner. It runs as a private Telegram bot.</p>
-<p>With the owner's permission, it reads the owner's Google Calendar and adds, moves or removes the planning
-blocks it created itself (for example study or project time). It does not change other events.</p>
-<p>It is not a public service: no one else can sign up or use it.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="./"><img src="logo.svg" alt="">Assistant Hub</a>
+  <nav><a href="./#how">How it works</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Personal &amp; private</span>
+    <h1>A small team of AI assistants, run for one person.</h1>
+    <p>Assistant Hub plans its owner's week, keeps a task list and sends a morning briefing, all through a private
+    Telegram chat. AI suggests, code checks the rules, and the owner stays in control.</p>
+  </div>
+  <img src="logo.svg" alt="Assistant Hub logo">
+</div></div>
+
+<section><div class="wrap">
+  <h2>What it does</h2>
+  <p class="lead">Built for its owner's own routine. It is not a public service, and no one else can sign up or use it.</p>
+  <div class="grid">
+    <div class="card"><div class="icon">📅</div><h3>Plans the week</h3>
+      <p>Adds study and project blocks to Google Calendar around work hours, and finds free slots on request.</p></div>
+    <div class="card"><div class="icon">⏱️</div><h3>Adapts on the day</h3>
+      <p>Running late? It shifts the day's blocks and keeps the evening wind-down time free.</p></div>
+    <div class="card"><div class="icon">☀️</div><h3>Morning briefing</h3>
+      <p>A short daily summary of today's calendar and tasks, sent to the owner's private chat.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="lead">"AI decides, code does." The model never acts on its own; every action passes through checks in code.</p>
+  <div class="steps">
+    <div class="step"><h3>AI plans</h3><p>A model turns a message into a structured plan.</p></div>
+    <div class="step"><h3>Code checks</h3><p>Rules like work hours and daily limits are enforced in code.</p></div>
+    <div class="step"><h3>Owner approves</h3><p>Anything that leaves the hub waits for the owner's OK.</p></div>
+    <div class="step"><h3>Code acts &amp; logs</h3><p>Actions run through a fixed toolbox and every one is logged.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Your data, kept small</h2>
+  <p class="lead">It only touches the owner's own calendar, and only the blocks it created can be moved or removed.
+  Nothing is sold or shared for advertising.</p>
+  <p class="note">Read the full <a href="privacy.html">privacy policy</a> for what it accesses and how to revoke access.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Assistant Hub. A personal, private project.</span>
+  <span><a href="./">Home</a><a href="privacy.html">Privacy policy</a></span>
+</div></footer>
 </body>
 </html>
